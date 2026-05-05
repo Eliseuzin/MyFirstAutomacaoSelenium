@@ -56,3 +56,4 @@ for v in videos:
 print(f"\nTotal coletado: {len(videos)}")
 
 input("Pressione ENTER para fechar...")
+

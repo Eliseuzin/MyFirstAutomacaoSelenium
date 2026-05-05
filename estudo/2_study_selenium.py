@@ -9,6 +9,8 @@ import time
 #importar biblioteca para pular anuncio
 from selenium.common.exceptions import TimeoutException
 
+#options é para evitar que o site detecte que estamos usando automação,
+# o que pode impedir que o site funcione corretamente ou bloqueie o acesso.
 options = Options()
 options.add_argument("--disable-blink-features=AutomationControlled")
 
